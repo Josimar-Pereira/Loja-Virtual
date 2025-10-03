@@ -1,0 +1,9 @@
+{
+  "name": "Loja Virtual",
+  "short_name": "Loja",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#343a40",
+  "orientation": "portrait"
+}
